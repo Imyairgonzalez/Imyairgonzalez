@@ -1,9 +1,9 @@
 # ¡Holaaaaaaa! Soy Yair Gonzalez
-
+### Estudiante de Matemáticas Aplicadas y Computación aspirante a ML Engineer / MLOps.
 <p align="center">
   <img src="https://github.com/Imyairgonzalez/Imyairgonzalez/blob/1bb55fa7546864a9226c5b78e16a2bd3312dfefc/IMG_6622.HEIC" alt="Yooo" width="300">
 </p>
-### Estudiante de Matemáticas Aplicadas y Computación aspirante a ML Engineer / MLOps.
+
 
 
 Apasionado por resolver problemas basados en datos y construir modelos de Machine Learning que resuelvan problemas reales. Actualmente cursando el **7° semestre** en la **UNAM**, enfocado en fortalecer mis bases matemáticas, nube y software engineering.
