@@ -1,6 +1,10 @@
-# ¡Hola! Soy Yair Gonzalez.
+# ¡Holaaaaaaa! Soy Yair Gonzalez
 
+<p align="center">
+  <img src="https://github.com/Imyairgonzalez/Imyairgonzalez/blob/1bb55fa7546864a9226c5b78e16a2bd3312dfefc/IMG_6622.HEIC" alt="Yooo" width="300">
+</p>
 ### Estudiante de Matemáticas Aplicadas y Computación aspirante a ML Engineer / MLOps.
+
 
 Apasionado por resolver problemas basados en datos y construir modelos de Machine Learning que resuelvan problemas reales. Actualmente cursando el **7° semestre** en la **UNAM**, enfocado en fortalecer mis bases matemáticas, nube y software engineering.
 
@@ -11,6 +15,7 @@ Apasionado por resolver problemas basados en datos y construir modelos de Machin
 - 📚 Estudiando **MAC** con enfoque en **Modelado Estadístico hacia Aprendizaje Supervisado y no Supervisado**.
 - 🌱 Aprendiendo actualmente sobre **Deep Learning, SQL avanzado y PySpark**.
 - 💼 Abierto a oportunidades de **prácticas profesionales** en Data Science / Data Analytics.
+- 🏋️ Deportes que practico: *Salto de Longitud*, *Natación* y *Ciclismo*, con experiencia competitiva.
 - 📫 Contáctame en: **imyairgonzalez@proton.me**
 
 ---
@@ -32,9 +37,10 @@ Apasionado por resolver problemas basados en datos y construir modelos de Machin
 
 ### 🏆 Certificaciones y Aprendizaje Continuo
 
+- 📜 **AWS AI Practitioner** – *AWS*
 - 📜 **Business for All** – *Harvard Business Publishing*
 - 📜 **CS50's Computer Science** – *edX*
-- 📜 **AWS AI Practitioner** – *AWS*
+
 
 ---
 
