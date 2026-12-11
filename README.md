@@ -9,8 +9,7 @@ Apasionado por resolver problemas basados en datos y construir modelos de Machin
 ### 🎓 Sobre mí
 
 - 📚 Estudiando **MAC** con enfoque en **Modelado Estadístico hacia Aprendizaje Supervisado y no Supervisado**.
-- 🌱 Aprendiendo actualmente sobre **Deep Learning, Redes Neuronales, SQL avanzado y PySpark**.
-- 👯 Buscando colaborar en **proyectos open-source, hackathons o competencias de Kaggle**.
+- 🌱 Aprendiendo actualmente sobre **Deep Learning, SQL avanzado y PySpark**.
 - 💼 Abierto a oportunidades de **prácticas profesionales** en Data Science / Data Analytics.
 - 📫 Contáctame en: **imyairgonzalez@proton.me**
 
@@ -41,5 +40,5 @@ Apasionado por resolver problemas basados en datos y construir modelos de Machin
 
 ### 🤝 Conectemos
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/yair-gonzalez-lopez-06145323b)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/eduardoygl)
