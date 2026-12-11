@@ -19,7 +19,7 @@
 ### 🛠️ Herramientas y Tecnologías que manejo
 
 #### **Lenguajes y Bases de Datos**
-![Python](https://shields.io)
+![Python](Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://shields.io)
 ![Bash](https://shields.io)
 
