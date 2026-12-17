@@ -22,8 +22,6 @@ Apasionado por resolver problemas basados en datos y construir modelos de Machin
 
 ### 🛠️ Herramientas y Tecnologías que manejo
 
-### 🛠️ Herramientas y Tecnologías que manejo
-
 **Lenguajes y Bases de Datos**
 [![Lenguajes](https://skillicons.dev/icons?i=py,postgres,bash&theme=dark)](https://skillicons.dev)
 
